@@ -13,8 +13,8 @@ interface Translation {
 export const ui: Record<Language, Translation> = {
   'de': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Entwicklung, nützliche Apps, Open Source',
-    description: 'Persönlicher Blog: Entwicklung, nützliche Apps, Open Source und mehr.',
+    subtitle: 'Entwicklung, Automatisierung, KI',
+    description: 'Persönlicher Blog eines Entwicklers: Entwicklung, Automatisierung und Arbeit mit KI — echte Fälle und nützliche Notizen.',
     posts: 'Beiträge',
     tags: 'Schlagwörter',
     about: 'Über',
@@ -22,8 +22,8 @@ export const ui: Record<Language, Translation> = {
   },
   'en': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Development, useful apps, open source',
-    description: 'Personal blog: development, useful apps, open source and more.',
+    subtitle: 'Development, automation, AI',
+    description: 'Personal blog of a software developer: development, automation, and working with AI — real cases and useful notes.',
     posts: 'Posts',
     tags: 'Tags',
     about: 'About',
@@ -31,8 +31,8 @@ export const ui: Record<Language, Translation> = {
   },
   'es': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Desarrollo, aplicaciones útiles, código abierto',
-    description: 'Blog personal: desarrollo, aplicaciones útiles, código abierto y más.',
+    subtitle: 'Desarrollo, automatización, IA',
+    description: 'Blog personal de un desarrollador: desarrollo, automatización y trabajo con IA — casos reales y notas útiles.',
     posts: 'Artículos',
     tags: 'Etiquetas',
     about: 'Sobre',
@@ -40,8 +40,8 @@ export const ui: Record<Language, Translation> = {
   },
   'fr': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Développement, applications utiles, open source',
-    description: 'Blog personnel : développement, applications utiles, open source et plus.',
+    subtitle: 'Développement, automatisation, IA',
+    description: 'Blog personnel d\'un développeur : développement, automatisation et travail avec l\'IA — cas réels et notes utiles.',
     posts: 'Articles',
     tags: 'Étiquettes',
     about: 'À propos',
@@ -85,8 +85,8 @@ export const ui: Record<Language, Translation> = {
   },
   'ru': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Разработка, полезные приложения, опенсорс',
-    description: 'Личный блог: разработка, полезные приложения, опенсорс и много ещё чего.',
+    subtitle: 'Разработка, автоматизация, ИИ',
+    description: 'Личный блог разработчика: разработка, автоматизация и работа с ИИ — реальные кейсы и полезные заметки.',
     posts: 'Посты',
     tags: 'Теги',
     about: 'О себе',
@@ -94,8 +94,8 @@ export const ui: Record<Language, Translation> = {
   },
   'tr': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Geliştirme, kullanışlı uygulamalar, açık kaynak',
-    description: 'Kişisel blog: geliştirme, kullanışlı uygulamalar, açık kaynak ve daha fazlası.',
+    subtitle: 'Geliştirme, otomasyon, yapay zeka',
+    description: 'Bir yazılım geliştiricisinin kişisel blogu: geliştirme, otomasyon ve yapay zeka ile çalışma — gerçek vakalar ve kullanışlı notlar.',
     posts: 'Yazılar',
     tags: 'Etiketler',
     about: 'Hakkında',
@@ -103,8 +103,8 @@ export const ui: Record<Language, Translation> = {
   },
   'uk': {
     title: 'Yet another b... Useful notes.',
-    subtitle: 'Розробка, корисні застосунки, опенсорс',
-    description: 'Особистий блог: розробка, корисні застосунки, опенсорс та багато іншого.',
+    subtitle: 'Розробка, автоматизація, ШІ',
+    description: 'Особистий блог розробника: розробка, автоматизація та робота зі ШІ — реальні кейси та корисні нотатки.',
     posts: 'Пости',
     tags: 'Теги',
     about: 'Про мене',

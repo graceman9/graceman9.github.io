@@ -6,9 +6,9 @@ export const themeConfig: ThemeConfig = {
     // site title
     title: 'Yet another b... Useful notes.',
     // site subtitle
-    subtitle: 'Development, useful apps, open source',
+    subtitle: 'Development, automation, AI',
     // site description
-    description: 'Personal blog: development, useful apps, open source and more.',
+    description: 'Personal blog of a software developer: development, automation, and working with AI — real cases and useful notes.',
     // use i18n title/subtitle/description from src/i18n/ui.ts instead of static ones above
     i18nTitle: true, // true | false
     // author name
